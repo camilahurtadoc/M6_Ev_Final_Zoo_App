@@ -11,9 +11,6 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-plugins {
-    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-}
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
@@ -22,6 +19,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "M6_Ev_Final_Zoo_App"
+
+rootProject.name = "Zoo App"
 include(":app")
  
